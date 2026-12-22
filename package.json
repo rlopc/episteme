@@ -3,10 +3,10 @@
   "private": true,
   "license": "AGPL-3.0-or-later",
   "devDependencies": {
-    "@cspell/dict-es-es": "3.0.9",
-    "@fission-ai/openspec": "2.1.0",
-    "cspell": "10.5.1",
-    "markdownlint-cli2": "0.24.1",
-    "prettier": "3.10.1"
+    "@cspell/dict-es-es": "3.0.10",
+    "@fission-ai/openspec": "2.4.1",
+    "cspell": "10.7.0",
+    "markdownlint-cli2": "0.24.2",
+    "prettier": "3.10.3"
   }
 }
